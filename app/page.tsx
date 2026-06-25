@@ -6,7 +6,7 @@ import "@/app/styles.css";
 
 export default function Home() {
   return (
-    <main className="max-w-3xl mx-auto px-4 py-8">
+    <main className="max-w-3xl mx-auto px-3 py-8">
       <Hero />
       <Narrative />
       <DataSection />
