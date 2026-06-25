@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background-color: #faf9f6; /* newsprint cream */
+  color: #1a1a1a;
+}
+
+.prose-serif {
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+@layer utilities {
+  .max-w-prose {
+    max-width: 640px;
+  }
+}
